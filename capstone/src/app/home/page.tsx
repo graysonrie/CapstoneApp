@@ -117,9 +117,9 @@ export default function HomePage() {
             <Leaf aria-hidden className="size-5 text-primary" />
             My Collection
           </AnimatedButton>
-          <AnimatedButton href="/recent_finds" variant="defaultGlass" className="h-14 w-full gap-2 text-md">
+          <AnimatedButton href="/social" variant="defaultGlass" className="h-14 w-full gap-2 text-md">
             <Users aria-hidden className="size-5 text-primary" />
-            Community Finds
+            Social
           </AnimatedButton>
         </nav>
 
