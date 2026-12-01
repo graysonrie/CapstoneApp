@@ -126,6 +126,8 @@ pub async fn get_users_by_xp(
             user::Column::Level,
             user::Column::RankTitle,
         ])
+        // XP resets on each level up, so level must be the primary sort key
+        .order_by_desc(user::Column::Level)
         .order_by_desc(user::Column::Xp)
         .all(db)
         .await
