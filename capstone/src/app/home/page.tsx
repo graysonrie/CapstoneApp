@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect } from "react";
-import { Check, Leaf, Trophy, User, Users, WifiOff } from "lucide-react";
+import { Check, Leaf, User, Users, WifiOff } from "lucide-react";
 import { motion } from "motion/react";
 import { useQuery } from "@tanstack/react-query";
 
@@ -58,15 +58,7 @@ export default function HomePage() {
   return (
     <>
       <PointGridBg />
-      <div className="sticky top-4 z-20 flex w-full justify-between self-end px-4">
-        <AnimatedButton
-          href="/leaderboard"
-          size="icon"
-          variant="defaultGlass"
-          className="size-16 rounded-full"
-          aria-label="Leaderboard">
-          <Trophy className="size-7"/>
-        </AnimatedButton>
+      <div className="sticky top-4 z-20 flex w-full justify-end self-end px-4">
         <AnimatedButton
           href="/profile"
           size="icon"
@@ -117,9 +109,9 @@ export default function HomePage() {
             <Leaf aria-hidden className="size-5 text-primary" />
             My Collection
           </AnimatedButton>
-          <AnimatedButton href="/recent_finds" variant="defaultGlass" className="h-14 w-full gap-2 text-md">
+          <AnimatedButton href="/social" variant="defaultGlass" className="h-14 w-full gap-2 text-md">
             <Users aria-hidden className="size-5 text-primary" />
-            Community Finds
+            Social
           </AnimatedButton>
         </nav>
 

@@ -18,7 +18,8 @@ export default function ScanOnlyMobileNavBar() {
     pathname === "/setup" ||
     pathname === "/plant_screenshot" ||
     pathname === "/map" ||
-    pathname === "/recent_finds";
+    pathname === "/recent_finds" ||
+    pathname.startsWith("/social");
 
   if (hideScan) {
     return null;
